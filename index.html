@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Клюс Назар — Резюме (Media Buyer)</title>
+  <style>
+    /* ---------- Base ---------- */
+    :root{
+      --bg:#0e141b;
+      --card:#0f1722cc;
+      --text:#e6edf3;
+      --muted:#9fb0c3;
+      --accent:#ff4d6d;
+      --green:#6ee7b7;
+      --cyan:#67e8f9;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --maxw:1120px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+      color:var(--text); background:var(--bg);
+      /* Mountain background with dark gradient overlay */
+      background-image:
+        linear-gradient(180deg, rgba(10,14,20,.8) 0%, rgba(10,14,20,.9) 60%, rgba(10,14,20,1) 100%),
+        url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1800&auto=format&fit=crop');
+      background-size:cover; background-position:center; background-attachment:fixed;
+    }
+    .wrap{max-width:var(--maxw); margin:auto; padding:56px 20px 80px}
+    header{ text-align:center; margin-bottom:28px }
+    .name{
+      font-size:clamp(36px,6vw,68px);
+      font-weight:900; letter-spacing:.06em; text-transform:uppercase;
+      line-height:1.05; margin:12px 0 6px;
+      text-shadow:0 6px 20px rgba(0,0,0,.45);
+    }
+    .role{
+      font-weight:700; letter-spacing:.2em; text-transform:uppercase;
+      color:var(--muted); font-size:13px;
+    }
+    .grid{
+      display:grid; gap:18px; margin-top:24px;
+      grid-template-columns: 1.1fr 1fr 1fr;
+    }
+    @media (max-width: 980px){
+      .grid{ grid-template-columns: 1fr; }
+    }
+    .card{
+      background:var(--card); border:1px solid rgba(255,255,255,.06);
+      border-radius:18px; padding:18px 18px 14px; box-shadow:var(--shadow);
+      backdrop-filter: blur(6px);
+    }
+    h2{
+      margin:4px 0 8px; font-size:18px; letter-spacing:.06em;
+      text-transform:uppercase; color:#dbeafe
+    }
+    ul{margin:0; padding-left:20px}
+    li{margin:.35em 0}
+    .dot{color:var(--cyan)}
+    .muted{color:var(--muted)}
+    /* tag pills */
+    .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+    .tag{
+      padding:5px 10px; border:1px solid rgba(255,255,255,.12);
+      border-radius:999px; font-size:12px; color:#d1e7ff; background:rgba(255,255,255,.04)
+    }
+    /* contact block */
+    .contacts a{color:var(--text); text-decoration:none}
+    .contacts a:hover{color:#fff; text-decoration:underline}
+    /* footer note & print styles */
+    footer{margin-top:22px; text-align:center; color:var(--muted); font-size:13px}
+    @media print{
+      body{background:none; color:#111}
+      .card{box-shadow:none; border-color:#ccc; background:#fff}
+      .name{color:#000; text-shadow:none}
+      .role{color:#444}
+      footer{color:#555}
+      a{color:#000}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="name">Клюс Назар</div>
+      <div class="role">Junior / Middle Media Buyer · Facebook · Push · TikTok</div>
+      <div class="tags" aria-label="стек">
+        <span class="tag">Білий та «сірий» трафік</span>
+        <span class="tag">Keitaro / Binom</span>
+        <span class="tag">Cloaking basics</span>
+        <span class="tag">Spy-сервіси</span>
+        <span class="tag">A/B тестування</span>
+        <span class="tag">Аналітика UTM</span>
+      </div>
+    </header>
+
+    <section class="grid">
+      <!-- Навички -->
+      <article class="card">
+        <h2>Професійні навички та вміння</h2>
+        <ul>
+          <li><span class="dot">●</span> Закупівля <strong>білого</strong> та «<strong>сірого</strong>» трафіку: FB, Push, TikTok; запуск, масштабування, оптимізація.</li>
+          <li><span class="dot">●</span> Повний цикл РК: ресерч офферів, створення креативів, налаштування трекінгу, аналітика, звітність.</li>
+          <li><span class="dot">●</span> <strong>Facebook</strong>: BM/Ads Manager, піксель, CAPI, whitelist/blacklist, робота з різними ГЕО та культурними особливостями.</li>
+          <li><span class="dot">●</span> <strong>Push-трафік</strong>: сегментація, фреквенсі, креативи (headline/icon), оптимізація за KPI (CTR, CR, ROI).</li>
+          <li><span class="dot">●</span> <strong>TikTok Ads</strong>: підбір форматів (Spark/Non‑Spark), прогрів акаунтів, креативи під UGC.</li>
+          <li><span class="dot">●</span> Трекери: Keitaro/Binom; інтеграції з postback, антидетект-браузери, spy‑сервіси (AdHeart, FB Ads Library, Push tools).</li>
+          <li><span class="dot">●</span> <strong>Аналітика</strong>: Google Sheets/Looker Studio, UTM-маркінг, побудова воронки, A/B тестування креативів та прелендів.</li>
+          <li><span class="dot">●</span> Гнучкість і автономність: швидкий перехід між вертикалями, робота з малими/середніми бюджетами.</li>
+        </ul>
+      </article>
+
+      <!-- Досвід -->
+      <article class="card">
+        <h2>Досвід роботи</h2>
+        <ul>
+          <li><strong>Media Buyer — Freelance / In‑house</strong> <span class="muted">7 місяців</span>
+            <ul>
+              <li>Запуск і ведення РК у <strong>Facebook</strong>, <strong>Push</strong>, <strong>TikTok</strong> по білих (e‑com, мобільні утиліти) та «сірим» нішам (нутра/сабскрипшн за вимогами ГЕО).</li>
+              <li>Створення креативів (статичні/відео, UGC), тест 3–5 варіантів гіпотез, масштаб через дублі/інтереси/LLA.</li>
+              <li>Керування бюджетами $50–$200+/day, таргет на KPI: CTR, CPC, CR, CPP, ROAS/ROI.</li>
+              <li>Налаштування трекінгу через Keitaro, підключення постбеків, валідація подій (Pixel/CAPI).</li>
+              <li>Робота з ГЕО: EU, CEE, KZ, UA; адаптація креативів під локаль.</li>
+              <li>Оптимізація: відсікання зв’язок, листи на whitelist/blacklist, ротація креативів кожні 2–3 дні.</li>
+            </ul>
+          </li>
+          <li><strong>Traffic Researcher / Junior Buyer</strong> <span class="muted">2022 — 2023</span>
+            <ul>
+              <li>Ресерч офферів, аналіз конкурентів через spy‑сервіси, збір семантики та крео‑банку.</li>
+              <li>Ведення тестових бюджетів, складання щоденних звітів у Sheets, контроль сапорту акаунтів.</li>
+            </ul>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Контакти і цілі -->
+      <article class="card">
+        <h2>Мої контакти</h2>
+        <div class="contacts">
+          <p>📍 <strong>Львів / Remote</strong></p>
+          <p>📞 <a href="tel:+380000000000">+38 068 702 0303</a></p>
+          <p>✉️ <a href="mailto:nazar.klius@example.com">nazarklus1@gmail.com</a></p>
+          <p>💬 Telegram: <a href="https://t.me/yourhandle" target="_blank">@bratuha_n</a></p>
+        </div>
+        <h2>Цілі та мотивація</h2>
+        <ul>
+          <li><span class="dot">●</span> Масштабувати навички у командах з прозорою аналітикою та чіткими KPI.</li>
+          <li><span class="dot">●</span> Працювати з білим та «сірим» трафіком у Facebook, Push і TikTok, доводячи зв’язки до стабільного ROI.</li>
+          <li><span class="dot">●</span> Розвивати креативний підхід і знання інфраструктури (трекери, антидетект, білінг).</li>
+          <li><span class="dot">●</span> Ділитися знаннями в команді та документувати процеси.</li>
+        </ul>
+      </article>
+    </section>
+
+  </div>
+</body>
+</html>
